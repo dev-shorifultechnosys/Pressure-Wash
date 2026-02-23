@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pressure Wash & Sandblasting Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        window.FontAwesomeConfig = { autoReplaceSvg: 'nest' };
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0077b6',
+                        secondary: '#00b4d8',
+                        accent: '#90e0ef',
+                        dark: '#03045e',
+                        light: '#caf0f8',
+                        surface: '#ffffff',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Lexend', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=2532&auto=format&fit=crop')",
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #0077b6; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #005f91; }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .text-shadow { text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+        .clip-slant { clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); }
+        .clip-slant-reverse { clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%); }
+    </style>
+</head>
+<body class="font-sans text-slate-800 antialiased bg-slate-50">
+
+    <!-- Header / Navigation -->
+    <header id="header" class="fixed w-full top-0 z-50 transition-all duration-300 glass-effect border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center text-white shadow-lg">
+                        <i class="fa-solid fa-water text-xl"></i>
+                    </div>
+                    <span class="font-display font-bold text-2xl text-dark tracking-tight">Pure<span class="text-primary">Blast</span></span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#hero" class="text-slate-600 hover:text-primary font-medium transition-colors text-sm uppercase tracking-wide">Home</a>
+                    <a href="#services" class="text-slate-600 hover:text-primary font-medium transition-colors text-sm uppercase tracking-wide">Services</a>
+                    <a href="#gallery" class="text-slate-600 hover:text-primary font-medium transition-colors text-sm uppercase tracking-wide">Gallery</a>
+                    <a href="#contact" class="text-slate-600 hover:text-primary font-medium transition-colors text-sm uppercase tracking-wide">Contact</a>
+                </nav>
+
+                <!-- Actions -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="https://instagram.com" target="_blank" class="text-slate-400 hover:text-pink-600 transition-colors text-xl">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="tel:+1234567890" class="bg-primary hover:bg-sky-700 text-white px-6 py-2.5 rounded-full font-semibold shadow-lg shadow-sky-200 transition-all transform hover:-translate-y-0.5 flex items-center gap-2 text-sm">
+                        <i class="fa-solid fa-phone"></i> Call Now
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-primary focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full left-0">
+            <div class="px-4 pt-2 pb-6 space-y-1 shadow-lg">
+                <a href="#hero" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50">Home</a>
+                <a href="#services" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50">Services</a>
+                <a href="#gallery" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50">Gallery</a>
+                <a href="#contact" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50">Contact</a>
+                <div class="pt-4 flex items-center gap-4 px-3">
+                    <a href="tel:+1234567890" class="flex-1 text-center bg-primary text-white px-4 py-3 rounded-lg font-bold shadow-md">
+                        <i class="fa-solid fa-phone mr-2"></i> Call Now
+                    </a>
+                    <a href="#" class="text-pink-600 text-2xl p-2 bg-pink-50 rounded-lg">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative pt-20 h-[800px] flex items-center overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://devshorifultechnosys.com/wp-content/uploads/2026/02/IMG_20260128_184906_864.jpg" class="w-full h-full object-cover" alt="Pressure washing specialist working">
+            <div class="absolute inset-0 bg-gradient-to-r from-dark/90 via-dark/70 to-transparent"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8 animate-fade-in-up">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-accent font-medium text-sm">
+                        <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+                        Premium Pressure Washing & Sandblasting
+                    </div>
+                    
+                    <h1 class="text-5xl lg:text-7xl font-display font-bold text-white leading-tight">
+                        Restore the <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-secondary">True Beauty</span>
+                        <br>of Your Property
+                    </h1>
+                    
+                    <p class="text-lg text-slate-200 max-w-xl leading-relaxed">
+                        Professional exterior cleaning services that bring your surfaces back to life. From delicate residential siding to tough industrial sandblasting, we handle it all with precision.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <a href="#contact" class="px-8 py-4 bg-primary hover:bg-sky-600 text-white rounded-lg font-bold text-lg shadow-lg shadow-primary/30 transition-all transform hover:-translate-y-1 text-center">
+                            Get a Free Quote
+                        </a>
+                        <a href="#gallery" class="px-8 py-4 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/20 rounded-lg font-bold text-lg transition-all flex items-center justify-center gap-3 group">
+                            <i class="fa-solid fa-play w-8 h-8 rounded-full bg-white text-dark flex items-center justify-center text-xs group-hover:scale-110 transition-transform"></i>
+                            See Our Work
+                        </a>
+                    </div>
+                    
+                    <div class="flex items-center gap-8 pt-8 border-t border-white/10">
+                        <div class="flex -space-x-3">
+                            <img class="w-10 h-10 rounded-full border-2 border-dark" src="https://devshorifultechnosys.com/wp-content/uploads/2025/12/Woman-1.jpeg" alt="Client">
+                            <img class="w-10 h-10 rounded-full border-2 border-dark" src="https://devshorifultechnosys.com/wp-content/uploads/2025/12/Man-3.jpeg" alt="Client">
+                            <img class="w-10 h-10 rounded-full border-2 border-dark" src="https://devshorifultechnosys.com/wp-content/uploads/2025/12/man-2.jpeg" alt="Client">
+                            <div class="w-10 h-10 rounded-full border-2 border-dark bg-secondary flex items-center justify-center text-xs font-bold text-white">+500</div>
+                        </div>
+                        <div class="text-white text-sm">
+                            <div class="flex text-yellow-400 text-xs mb-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="font-bold">5.0/5</span> from satisfied clients
+                        </div>
+                    </div>
+                </div>
+                <!-- Floating Card Element -->
+                <div class="hidden lg:block relative">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-primary to-secondary rounded-2xl blur-lg opacity-30 animate-pulse"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl border border-white/20 p-6 rounded-2xl shadow-2xl">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-white font-bold text-xl">Recent Transformation</h3>
+                            <span class="bg-green-500/20 text-green-300 px-3 py-1 rounded-full text-xs font-medium border border-green-500/30">Completed Today</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 h-64">
+                            <div class="relative h-full rounded-lg overflow-hidden group">
+                                <div class="absolute top-2 left-2 bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur-sm">Before</div>
+                                <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?q=80&w=2574&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Dirty fence">
+                            </div>
+                            <div class="relative h-full rounded-lg overflow-hidden group">
+                                <div class="absolute top-2 left-2 bg-primary/80 text-white text-xs px-2 py-1 rounded backdrop-blur-sm">After</div>
+                                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=2669&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Clean fence">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce text-white/50">
+            <span class="text-xs uppercase tracking-widest">Scroll</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </section>
+<br>
+<br>
+    <!-- Features / Stats Strip -->
+    <div class="bg-primary relative z-20 -mt-10 mx-4 lg:mx-auto max-w-7xl rounded-xl shadow-xl p-8 lg:p-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-white divide-y md:divide-y-0 md:divide-x divide-white/20">
+            <div class="flex items-center gap-6 px-4">
+                <div class="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center text-3xl">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold">Licensed & Insured</h4>
+                    <p class="text-sky-100 text-sm mt-1">100% Protection Guarantee</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-6 px-4 pt-8 md:pt-0">
+                <div class="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center text-3xl">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold">Fast Turnaround</h4>
+                    <p class="text-sky-100 text-sm mt-1">Same-day quotes available</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-6 px-4 pt-8 md:pt-0">
+                <div class="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center text-3xl">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold">Eco-Friendly</h4>
+                    <p class="text-sky-100 text-sm mt-1">Biodegradable cleaning agents</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-slate-50 relative">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-slate-100/50 -skew-x-12 z-0 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-primary font-bold uppercase tracking-wider text-sm">Our Expertise</span>
+                <h2 class="text-4xl md:text-5xl font-display font-bold text-slate-900 mt-2 mb-6">Professional Cleaning Solutions</h2>
+                <p class="text-slate-600 text-lg">We use state-of-the-art equipment and techniques to deliver superior results for both residential and commercial properties.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-slate-100">
+                    <div class="h-64 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-dark/20 group-hover:bg-dark/0 transition-colors z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1598257006458-087169a1f08d?q=80&w=2670&auto=format&fit=crop" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" alt="Pressure Washing">
+                        <div class="absolute bottom-4 left-4 z-20">
+                            <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center text-primary text-2xl shadow-lg">
+                                <i class="fa-solid fa-house-chimney"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3 group-hover:text-primary transition-colors">House Washing</h3>
+                        <p class="text-slate-600 mb-6">Soft wash techniques to remove algae, mold, and dirt from siding without causing damage. Perfect for vinyl, stucco, and wood.</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-sm text-slate-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Low pressure system</li>
+                            <li class="flex items-center text-sm text-slate-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Biodegradable solutions</li>
+                        </ul>
+                        <a href="#contact" class="inline-flex items-center font-semibold text-primary hover:text-secondary">Learn more <i class="fa-solid fa-arrow-right ml-2 text-sm"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-slate-100">
+                    <div class="h-64 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-dark/20 group-hover:bg-dark/0 transition-colors z-10"></div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBfdsVKcuUcJkQigkW8EBzzjzgs3btw2Jihw&s" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" alt="Driveway Cleaning">
+                        <div class="absolute bottom-4 left-4 z-20">
+                            <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center text-primary text-2xl shadow-lg">
+                                <i class="fa-solid fa-road"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3 group-hover:text-primary transition-colors">Driveway & Concrete</h3>
+                        <p class="text-slate-600 mb-6">High-pressure surface cleaning to remove oil stains, tire marks, and grime from driveways, sidewalks, and patios.</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-sm text-slate-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Deep stain removal</li>
+                            <li class="flex items-center text-sm text-slate-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Sealing options available</li>
+                        </ul>
+                        <a href="#contact" class="inline-flex items-center font-semibold text-primary hover:text-secondary">Learn more <i class="fa-solid fa-arrow-right ml-2 text-sm"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-slate-100">
+                    <div class="h-64 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-dark/20 group-hover:bg-dark/0 transition-colors z-10"></div>
+                        <img src="https://imsaustralia.com.au/wp-content/uploads/2024/07/services-Sand-Blasting-Painting.webp" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" alt="Sandblasting">
+                        <div class="absolute bottom-4 left-4 z-20">
+                            <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center text-primary text-2xl shadow-lg">
+                                <i class="fa-solid fa-hammer"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3 group-hover:text-primary transition-colors">Sandblasting</h3>
+                        <p class="text-slate-600 mb-6">Industrial-grade abrasive blasting for paint removal, rust elimination, and surface preparation for heavy machinery or metal structures.</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-sm text-slate-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Rust & Paint Removal</li>
+                            <li class="flex items-center text-sm text-slate-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Surface Prep</li>
+                        </ul>
+                        <a href="#contact" class="inline-flex items-center font-semibold text-primary hover:text-secondary">Learn more <i class="fa-solid fa-arrow-right ml-2 text-sm"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery / Before & After Section -->
+    <section id="gallery" class="py-24 bg-dark text-white relative overflow-hidden">
+        <!-- Decorative Background Elements -->
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <div class="absolute top-20 left-10 w-64 h-64 rounded-full bg-primary blur-3xl"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 rounded-full bg-secondary blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div class="max-w-2xl">
+                    <span class="text-accent font-bold uppercase tracking-wider text-sm">Visual Proof</span>
+                    <h2 class="text-4xl md:text-5xl font-display font-bold mt-2">Before & After Gallery</h2>
+                    <p class="text-slate-300 text-lg mt-4">Browse our recent projects to see the dramatic difference our professional cleaning makes.</p>
+                </div>
+                <div class="flex gap-2">
+                    <button class="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center hover:bg-white hover:text-dark transition-colors"><i class="fa-solid fa-arrow-left"></i></button>
+                    <button class="w-12 h-12 rounded-full bg-primary border border-primary flex items-center justify-center hover:bg-white hover:text-primary transition-colors"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Comparison Grid -->
+            <div class="grid lg:grid-cols-2 gap-8 mb-20">
+                <!-- Comparison Item 1 (Fence) -->
+                <div class="bg-white/5 rounded-2xl p-4 border border-white/10 hover:border-primary/50 transition-colors">
+                    <div class="relative h-[400px] w-full rounded-xl overflow-hidden group cursor-pointer">
+                        <!-- Using absolute positioning to simulate slider effect visually for design -->
+                        <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?q=80&w=2574&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover" alt="Before">
+                        <div class="absolute inset-0 w-1/2 overflow-hidden border-r-4 border-white shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=2669&auto=format&fit=crop" class="absolute inset-0 w-[200%] max-w-none h-full object-cover" alt="After">
+                        </div>
+                        
+                        <!-- Labels -->
+                        <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded text-xs font-bold uppercase tracking-wider">After</div>
+                        <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded text-xs font-bold uppercase tracking-wider">Before</div>
+                        
+                        <!-- Slider Handle Mockup -->
+                        <div class="absolute inset-y-0 left-1/2 -ml-5 w-10 flex items-center justify-center pointer-events-none">
+                            <div class="w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center text-dark text-sm">
+                                <i class="fa-solid fa-arrows-left-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4 px-2">
+                        <h4 class="text-xl font-bold">Wood Fence Restoration</h4>
+                        <p class="text-slate-400 text-sm mt-1">Pressure wash and stain removal</p>
+                    </div>
+                </div>
+
+                <!-- Comparison Item 2 (Pavement) -->
+                <div class="bg-white/5 rounded-2xl p-4 border border-white/10 hover:border-primary/50 transition-colors">
+                    <div class="relative h-[400px] w-full rounded-xl overflow-hidden group cursor-pointer">
+                        <img src="https://images.unsplash.com/photo-1621252179027-94459d27d3ee?q=80&w=2670&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover" alt="Before">
+                        <div class="absolute inset-0 w-1/2 overflow-hidden border-r-4 border-white shadow-2xl">
+                             <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=2670&auto=format&fit=crop" class="absolute inset-0 w-[200%] max-w-none h-full object-cover" alt="After">
+                        </div>
+                         <!-- Labels -->
+                         <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded text-xs font-bold uppercase tracking-wider">After</div>
+                         <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded text-xs font-bold uppercase tracking-wider">Before</div>
+                         
+                         <!-- Slider Handle Mockup -->
+                         <div class="absolute inset-y-0 left-1/2 -ml-5 w-10 flex items-center justify-center pointer-events-none">
+                             <div class="w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center text-dark text-sm">
+                                 <i class="fa-solid fa-arrows-left-right"></i>
+                             </div>
+                         </div>
+                    </div>
+                    <div class="mt-4 px-2">
+                        <h4 class="text-xl font-bold">Concrete Driveway Cleaning</h4>
+                        <p class="text-slate-400 text-sm mt-1">Oil stain and tire mark removal</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Section -->
+            <div class="border-t border-white/10 pt-16">
+                <h3 class="text-2xl font-bold mb-8 text-center">Watch Us In Action</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Video 1 -->
+                    <div class="relative group rounded-xl overflow-hidden aspect-video bg-slate-800 shadow-lg">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw4nb0tCUkqvYSMg2r4EO58OUp9jOWjAir5g&s" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity" alt="Video Thumb">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <button class="w-16 h-16 bg-primary/90 text-white rounded-full flex items-center justify-center text-xl pl-1 shadow-lg transform group-hover:scale-110 transition-all">
+                                <i class="fa-solid fa-play"></i>
+                            </button>
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
+                            <p class="font-bold text-sm">Roof Cleaning Process</p>
+                        </div>
+                    </div>
+
+                    <!-- Video 2 -->
+                    <div class="relative group rounded-xl overflow-hidden aspect-video bg-slate-800 shadow-lg">
+                        <img src="https://irp.cdn-website.com/2d0e9a0b/dms3rep/multi/image-4-0f0d1dab.png" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity" alt="Video Thumb">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <button class="w-16 h-16 bg-primary/90 text-white rounded-full flex items-center justify-center text-xl pl-1 shadow-lg transform group-hover:scale-110 transition-all">
+                                <i class="fa-solid fa-play"></i>
+                            </button>
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
+                            <p class="font-bold text-sm">Commercial Sandblasting</p>
+                        </div>
+                    </div>
+
+                    <!-- Video 3 -->
+                    <div class="relative group rounded-xl overflow-hidden aspect-video bg-slate-800 shadow-lg">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ98EsJ4OmBUw6AHSACT8EkijJ2q_acUr19g&s" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity" alt="Video Thumb">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <button class="w-16 h-16 bg-primary/90 text-white rounded-full flex items-center justify-center text-xl pl-1 shadow-lg transform group-hover:scale-110 transition-all">
+                                <i class="fa-solid fa-play"></i>
+                            </button>
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
+                            <p class="font-bold text-sm">Patio Restoration</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Strip -->
+    <section class="py-16 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <i class="fa-solid fa-quote-left text-white/30 text-6xl mb-4 block"></i>
+            <h3 class="text-2xl md:text-4xl font-display font-bold text-white mb-6 leading-relaxed max-w-4xl mx-auto">
+                "PureBlast transformed our 20-year-old deck. It looks brand new! Professional, punctual, and the results speak for themselves. Highly recommended."
+            </h3>
+            <div class="flex items-center justify-center gap-4">
+                <img src="https://devshorifultechnosys.com/wp-content/uploads/2025/12/images.jpeg" class="w-12 h-12 rounded-full border-2 border-white" alt="Sarah J.">
+                <div class="text-left">
+                    <p class="text-white font-bold">Michael Thompson</p>
+                    <p class="text-sky-200 text-sm">Homeowner, Springfield</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden">
+                <div class="grid lg:grid-cols-5">
+                    <!-- Contact Info -->
+                    <div class="lg:col-span-2 bg-dark text-white p-10 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-64 h-64 bg-primary rounded-full blur-3xl -mr-32 -mt-32 opacity-20"></div>
+                        <div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary rounded-full blur-3xl -ml-32 -mb-32 opacity-20"></div>
+                        
+                        <div class="relative z-10">
+                            <h3 class="text-3xl font-display font-bold mb-2">Get in Touch</h3>
+                            <p class="text-slate-300 mb-8">Ready to restore your property? Fill out the form or give us a call for a free estimate.</p>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center flex-shrink-0 text-accent">
+                                        <i class="fa-solid fa-phone"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-slate-400">Call us directly</p>
+                                        <p class="text-lg font-bold">+1 (555) 123-4567</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center flex-shrink-0 text-accent">
+                                        <i class="fa-solid fa-envelope"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-slate-400">Email us</p>
+                                        <p class="text-lg font-bold">hello@pureblast.com</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center flex-shrink-0 text-accent">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-slate-400">Follow our work</p>
+                                        <a href="#" class="text-lg font-bold hover:text-accent transition-colors">@pureblast_clean</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="relative z-10 mt-12">
+                            <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                                <p class="text-sm text-slate-300 mb-2">"Excellent service from start to finish. The team was respectful of my property and plants."</p>
+                                <div class="flex text-yellow-400 text-xs">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="lg:col-span-3 p-10 lg:p-16">
+                        <h3 class="text-2xl font-bold text-slate-900 mb-6">Send us a message</h3>
+                        <form class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">First Name</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="John">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Last Name</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="Doe">
+                                </div>
+                            </div>
+                            
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Email Address</label>
+                                    <input type="email" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="john@example.com">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Phone Number</label>
+                                    <input type="tel" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="(555) 123-4567">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-2">Service Needed</label>
+                                <select class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all text-slate-600">
+                                    <option>Pressure Washing (House Siding)</option>
+                                    <option>Driveway / Concrete Cleaning</option>
+                                    <option>Sandblasting Services</option>
+                                    <option>Deck Restoration</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-2">Message / Project Details</label>
+                                <textarea rows="4" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="Tell us about your project..."></textarea>
+                            </div>
+
+                            <button type="button" class="w-full bg-primary hover:bg-sky-700 text-white font-bold py-4 rounded-lg shadow-lg shadow-primary/30 transition-all transform hover:-translate-y-1">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-slate-900 text-slate-300 pt-20 pb-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="space-y-6">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center text-white">
+                            <i class="fa-solid fa-water"></i>
+                        </div>
+                        <span class="font-display font-bold text-xl text-white">Pure<span class="text-primary">Blast</span></span>
+                    </div>
+                    <p class="text-sm leading-relaxed text-slate-400">
+                        Professional pressure washing and sandblasting services dedicated to restoring the beauty and value of your property.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-pink-600 hover:text-white transition-all"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-sky-400 hover:text-white transition-all"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#hero" class="hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="#services" class="hover:text-primary transition-colors">Services</a></li>
+                        <li><a href="#gallery" class="hover:text-primary transition-colors">Project Gallery</a></li>
+                        <li><a href="#contact" class="hover:text-primary transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Services</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-primary transition-colors">House Washing</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Concrete Cleaning</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Sandblasting</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Deck Restoration</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Commercial Cleaning</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Contact Info</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-primary"></i>
+                            <span>123 Cleaning Ave,<br>Suite 100, City, ST 12345</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-primary"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-primary"></i>
+                            <span>info@pureblast.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
+                <p>&copy; 2026 PureBlast Services. All rights reserved.</p>
+                <!-- <p>Designed for Wix Integration.</p> -->
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Smooth Scroll for Anchor Links (Native scroll-behavior handles most, this is backup/polish)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
